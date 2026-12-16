@@ -1,0 +1,8 @@
+{
+  "name": "Excel Learning Studio",
+  "description": "Interactive browser-based Microsoft Excel spreadsheet simulator, 10-level Data Analyst curriculum, Power Query & VBA Labs, and AI Excel Mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
